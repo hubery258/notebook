@@ -119,6 +119,26 @@ plugins:
         life/note/read_flow.md: methodology/read_flow.md
         methodology/anki_gram.md: methodology/anki/syntax.md
         methodology/anki_idea.md: methodology/anki/concepts.md
+        life/reading/action.md: life/reading/behavior/action.md
+        life/reading/camus1.md: life/reading/literature/camus1.md
+        life/reading/camus_note.md: life/reading/literature/camus_note.md
+        life/reading/crime.md: life/reading/literature/crime.md
+        life/reading/despair.md: life/reading/philosophy-society/despair.md
+        life/reading/dma.md: life/reading/literature/dma.md
+        life/reading/failure.md: life/reading/philosophy-society/failure.md
+        life/reading/flower_love.md: life/reading/literature/flower_love.md
+        life/reading/food.md: life/reading/literature/food.md
+        life/reading/hyon.md: life/reading/behavior/hyon.md
+        life/reading/karfka.md: life/reading/literature/karfka.md
+        life/reading/last_lesson.md: life/reading/philosophy-society/last_lesson.md
+        life/reading/life_philo.md: life/reading/philosophy-society/life_philo.md
+        life/reading/nervous.md: life/reading/literature/nervous.md
+        life/reading/nicai.md: life/reading/literature/nicai.md
+        life/reading/revenge.md: life/reading/philosophy-society/revenge.md
+        life/reading/shoutout.md: life/reading/literature/shoutout.md
+        life/reading/strange.md: life/reading/philosophy-society/strange.md
+        life/reading/writing.md: life/reading/writing-art/writing.md
+        life/reading/好趣味与坏艺术讲座.md: life/reading/writing-art/好趣味与坏艺术讲座.md
 
 nav:
   - 首页: index.md
@@ -190,29 +210,29 @@ nav:
   - 文艺向:
     - 阅读:
       - 小说与散文:
-        - 当尼采哭泣: life/reading/nicai.md
-        - 堕落·流放与王国: life/reading/camus1.md
-        - 加缪手记: life/reading/camus_note.md
-        - 罪与罚: life/reading/crime.md
-        - 花束般的恋爱: life/reading/flower_love.md
-        - 绝叫: life/reading/shoutout.md
-        - 地粮·天粮: life/reading/food.md
-        - 海边的卡夫卡: life/reading/karfka.md
-        - 德米安: life/reading/dma.md
-        - 焦虑的人: life/reading/nervous.md
+        - 当尼采哭泣: life/reading/literature/nicai.md
+        - 堕落·流放与王国: life/reading/literature/camus1.md
+        - 加缪手记: life/reading/literature/camus_note.md
+        - 罪与罚: life/reading/literature/crime.md
+        - 花束般的恋爱: life/reading/literature/flower_love.md
+        - 绝叫: life/reading/literature/shoutout.md
+        - 地粮·天粮: life/reading/literature/food.md
+        - 海边的卡夫卡: life/reading/literature/karfka.md
+        - 德米安: life/reading/literature/dma.md
+        - 焦虑的人: life/reading/literature/nervous.md
       - 哲学与社会:
-        - 在绝望之巅: life/reading/despair.md
-        - 我不在意人类的失败: life/reading/failure.md
-        - 将熟悉变为陌生: life/reading/strange.md
-        - 冯友兰谈哲学: life/reading/life_philo.md
-        - 哲学家的最后一课: life/reading/last_lesson.md
-        - 错位的复仇: life/reading/revenge.md
+        - 在绝望之巅: life/reading/philosophy-society/despair.md
+        - 我不在意人类的失败: life/reading/philosophy-society/failure.md
+        - 将熟悉变为陌生: life/reading/philosophy-society/strange.md
+        - 冯友兰谈哲学: life/reading/philosophy-society/life_philo.md
+        - 哲学家的最后一课: life/reading/philosophy-society/last_lesson.md
+        - 错位的复仇: life/reading/philosophy-society/revenge.md
       - 写作与艺术:
-        - 汪曾祺谈写作: life/reading/writing.md
-        - 好趣味与坏艺术（讲座）: life/reading/好趣味与坏艺术讲座.md
+        - 汪曾祺谈写作: life/reading/writing-art/writing.md
+        - 好趣味与坏艺术（讲座）: life/reading/writing-art/好趣味与坏艺术讲座.md
       - 行为与选择:
-        - 福格行为模型: life/reading/action.md
-        - Hell Yeah or No: life/reading/hyon.md
+        - 福格行为模型: life/reading/behavior/action.md
+        - Hell Yeah or No: life/reading/behavior/hyon.md
       - 福柯系列:
         - 前言: life/reading/foucault/index.md
         - 如何阅读福柯: life/reading/foucault/how_to_read.md
