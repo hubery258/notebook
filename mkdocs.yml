@@ -39,7 +39,8 @@ theme:
     - search.suggest # 搜索输入一些字母时推荐补全整个单词
     - search.highlight # 搜索出的文章关键词加入高亮
     - search.share #搜索分享按钮
-    - navigation.indexes #启用节索引页后，可以将文档直接附加到节
+    # 保留索引页的独立入口，避免 WSL 与 Zorin、福柯前言被折叠到分组标题中。
+    # - navigation.indexes
     - content.tabs.link
     - content.tooltips
     - content.code.copy #代码复制
@@ -123,6 +124,8 @@ nav:
         - API: cs/idea/api.md
     - 工具:
       - 开发基础配置:
+        - Linux 入门: cs/linux/intro.md
+        - WSL 与 Zorin: cs/linux/index.md
         - 环境变量与PATH: cs/tools/path.md
         - docker: cs/tools/docker.md
         - git: cs/Missing Semester/git.md

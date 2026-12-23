@@ -1,4 +1,4 @@
-# Linux入门笔记
+# WSL 与 Zorin
 
 !!! info "验收清单"
     [据说做完了就入门](http://simp.ly/p/RxGnnL)
