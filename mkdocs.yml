@@ -91,6 +91,35 @@ extra_javascript:
 repo_url: https://github.com/hubery258/notebook
 repo_name: note
 
+plugins:
+  - search
+  - redirects:
+      redirect_maps:
+        cs/ai.md: cs/tools/ai.md
+        cs/CS50X.md: cs/courses/cs50x/index.md
+        cs/cs50x/flask.md: cs/courses/cs50x/flask.md
+        cs/cs50x/html.md: cs/courses/cs50x/html.md
+        cs/cs50x/sql.md: cs/courses/cs50x/sql.md
+        cs/cs61a/data.md: cs/courses/cs61a/data.md
+        cs/cs61a/function.md: cs/courses/cs61a/function.md
+        cs/cs速成.md: cs/courses/crash-course.md
+        cs/jekyll.md: cs/publishing/jekyll.md
+        cs/js.md: cs/language/js.md
+        cs/koala1.md: project/koala/bff.md
+        cs/md.md: cs/publishing/markdown.md
+        cs/Missing Semester/git.md: cs/tools/git.md
+        cs/Missing Semester/lec1.md: cs/courses/missing-semester/lec1.md
+        cs/Missing Semester/lec2.md: cs/courses/missing-semester/lec2.md
+        cs/Missing Semester/lec3.md: cs/courses/missing-semester/lec3.md
+        cs/Missing Semester/lec4.md: cs/courses/missing-semester/lec4.md
+        cs/Missing Semester/lec5.md: cs/courses/missing-semester/lec5.md
+        cs/Missing Semester/lec6.md: cs/courses/missing-semester/lec6.md
+        cs/Missing Semester/lec7.md: cs/courses/missing-semester/lec7.md
+        cs/mkdocs.md: cs/publishing/mkdocs.md
+        life/note/read_flow.md: methodology/read_flow.md
+        methodology/anki_gram.md: methodology/anki/syntax.md
+        methodology/anki_idea.md: methodology/anki/concepts.md
+
 nav:
   - 首页: index.md
   - CS:
@@ -101,7 +130,7 @@ nav:
       - 环境变量与 PATH: cs/tools/path.md
     - 编程语言与 SQL:
       - Python: cs/language/python.md
-      - JavaScript: cs/js.md
+      - JavaScript: cs/language/js.md
       - C#: cs/language/cs.md
       - Dart: cs/language/dart.md
       - SQL: cs/language/sql.md
@@ -109,31 +138,31 @@ nav:
       - API 与软件接口: cs/idea/api.md
       - 领域驱动设计（DDD）: cs/idea/ddd.md
     - 开发工具:
-      - Git 基础: cs/Missing Semester/git.md
+      - Git 基础: cs/tools/git.md
       - Docker: cs/tools/docker.md
-      - AI 扫盲: cs/ai.md
+      - AI 扫盲: cs/tools/ai.md
     - 文档与建站:
-      - Markdown: cs/md.md
-      - MkDocs 配置: cs/mkdocs.md
-      - Jekyll 配置: cs/jekyll.md
+      - Markdown: cs/publishing/markdown.md
+      - MkDocs 配置: cs/publishing/mkdocs.md
+      - Jekyll 配置: cs/publishing/jekyll.md
     - 公开课:
-      - 计算机科学速成课: cs/cs速成.md
+      - 计算机科学速成课: cs/courses/crash-course.md
       - CS50x:
-        - 课程概览: cs/CS50X.md
-        - SQL: cs/cs50x/sql.md
-        - HTML、CSS 与 JavaScript: cs/cs50x/html.md
-        - Flask 与后端: cs/cs50x/flask.md
+        - 课程概览: cs/courses/cs50x/index.md
+        - SQL: cs/courses/cs50x/sql.md
+        - HTML、CSS 与 JavaScript: cs/courses/cs50x/html.md
+        - Flask 与后端: cs/courses/cs50x/flask.md
       - CS61A:
-        - 函数及其抽象: cs/cs61a/function.md
-        - 数据及其抽象: cs/cs61a/data.md
+        - 函数及其抽象: cs/courses/cs61a/function.md
+        - 数据及其抽象: cs/courses/cs61a/data.md
       - Missing Semester:
-        - 第 1 讲 · Shell: cs/Missing Semester/lec1.md
-        - 第 2 讲 · Shell 脚本与工具: cs/Missing Semester/lec2.md
-        - 第 3 讲 · Vim: cs/Missing Semester/lec3.md
-        - 第 4 讲 · 数据处理: cs/Missing Semester/lec4.md
-        - 第 5 讲 · 命令行环境: cs/Missing Semester/lec5.md
-        - 第 6 讲 · Git: cs/Missing Semester/lec6.md
-        - 第 7 讲 · 调试与性能分析: cs/Missing Semester/lec7.md
+        - 第 1 讲 · Shell: cs/courses/missing-semester/lec1.md
+        - 第 2 讲 · Shell 脚本与工具: cs/courses/missing-semester/lec2.md
+        - 第 3 讲 · Vim: cs/courses/missing-semester/lec3.md
+        - 第 4 讲 · 数据处理: cs/courses/missing-semester/lec4.md
+        - 第 5 讲 · 命令行环境: cs/courses/missing-semester/lec5.md
+        - 第 6 讲 · Git: cs/courses/missing-semester/lec6.md
+        - 第 7 讲 · 调试与性能分析: cs/courses/missing-semester/lec7.md
   - ZJU:
     - 数据结构基础（FDS）:
       - 第 2 章 · 算法分析: school/fds/chap2.md
@@ -153,10 +182,10 @@ nav:
     - Simple Tasker: project/simpletasker.md
     - Dreamland 博客逆向学习手册: project/dreamland/study.md
   - 方法论:
-    - 阅读工作流: life/note/read_flow.md
+    - 阅读工作流: methodology/read_flow.md
     - Anki 记忆:
-      - 基本概念: methodology/anki_idea.md
-      - 卡片语法: methodology/anki_gram.md
+      - 基本概念: methodology/anki/concepts.md
+      - 卡片语法: methodology/anki/syntax.md
     - 理财与投资: methodology/money.md
   - 文艺向:
     - 阅读:

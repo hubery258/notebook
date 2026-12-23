@@ -69,7 +69,7 @@ dreamland
 
 ## 2. 前端入口
 
-[紧急复习js](../../cs/js.md)
+[紧急复习js](../../cs/language/js.md)
 
 ### JSX与React
 

@@ -1,7 +1,7 @@
 # SQL
 
 !!! info "相关链接"
-    [过去笔记](https://note.ramenboy.cc/cs/cs50x/sql/)  
+    [过去笔记](../courses/cs50x/sql.md)<br>
     [docs](https://www.sqlite.org/docs.html)  
     [sqlite的datatype](https://www.sqlite.org/datatype3.html)
     [sqlite的外键约束](https://sqlite.org/foreignkeys.html)
