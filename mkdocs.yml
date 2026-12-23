@@ -92,102 +92,109 @@ repo_url: https://github.com/hubery258/notebook
 repo_name: note
 
 nav:
-  - Home: index.md
+  - 首页: index.md
   - CS:
-    - CS50X: 
-      - index: cs/CS50X.md
-      - sql: cs/cs50x/sql.md
-      - 前端三件套: cs/cs50x/html.md
-      - flask与后端: cs/cs50x/flask.md
-    - Computer Science Crash Course: cs/cs速成.md
-    - Missing Semester: 
-      - lec1 SHELL: cs/Missing Semester/lec1.md
-      - lec2 SHELL脚本: cs/Missing Semester/lec2.md 
-      - lec3 Vim: cs/Missing Semester/lec3.md
-      - lec4 数据处理: cs/Missing Semester/lec4.md
-      - lec5 命令行环境: cs/Missing Semester/lec5.md
-      - lec6 git: cs/Missing Semester/lec6.md
-      - lec7 调试与性能分析: cs/Missing Semester/lec7.md
-    - CS61A:
-      - 函数及其抽象: cs/cs61a/function.md
-      - 数据及其抽象: cs/cs61a/data.md
-    - 全栈开发:
-      - 开发语言:
-        - Dart: cs/language/dart.md 
-        - JavaScript: cs/js.md
-        - Csharp: cs/language/cs.md
-        - python: cs/language/python.md
-      - 数据库:
-        - sql: cs/language/sql.md
-      - 开发思想:
-        - ddd: cs/idea/ddd.md
-        - API: cs/idea/api.md
-    - 工具:
-      - 开发基础配置:
-        - Linux 入门: cs/linux/intro.md
-        - WSL 与 Zorin: cs/linux/index.md
-        - 环境变量与PATH: cs/tools/path.md
-        - docker: cs/tools/docker.md
-        - git: cs/Missing Semester/git.md
-        - shell: cs/tools/shell.md
-      - 文档与建站: 
-        - markdown: cs/md.md
-        - mkdocs配置: cs/mkdocs.md
-        - jekyll配置: cs/jekyll.md
-      - ai扫盲: cs/ai.md
+    - Linux 与命令行:
+      - Linux 入门: cs/linux/intro.md
+      - WSL 与 Zorin: cs/linux/index.md
+      - Shell 补遗: cs/tools/shell.md
+      - 环境变量与 PATH: cs/tools/path.md
+    - 编程语言与 SQL:
+      - Python: cs/language/python.md
+      - JavaScript: cs/js.md
+      - C#: cs/language/cs.md
+      - Dart: cs/language/dart.md
+      - SQL: cs/language/sql.md
+    - 软件设计:
+      - API 与软件接口: cs/idea/api.md
+      - 领域驱动设计（DDD）: cs/idea/ddd.md
+    - 开发工具:
+      - Git 基础: cs/Missing Semester/git.md
+      - Docker: cs/tools/docker.md
+      - AI 扫盲: cs/ai.md
+    - 文档与建站:
+      - Markdown: cs/md.md
+      - MkDocs 配置: cs/mkdocs.md
+      - Jekyll 配置: cs/jekyll.md
+    - 公开课:
+      - 计算机科学速成课: cs/cs速成.md
+      - CS50x:
+        - 课程概览: cs/CS50X.md
+        - SQL: cs/cs50x/sql.md
+        - HTML、CSS 与 JavaScript: cs/cs50x/html.md
+        - Flask 与后端: cs/cs50x/flask.md
+      - CS61A:
+        - 函数及其抽象: cs/cs61a/function.md
+        - 数据及其抽象: cs/cs61a/data.md
+      - Missing Semester:
+        - 第 1 讲 · Shell: cs/Missing Semester/lec1.md
+        - 第 2 讲 · Shell 脚本与工具: cs/Missing Semester/lec2.md
+        - 第 3 讲 · Vim: cs/Missing Semester/lec3.md
+        - 第 4 讲 · 数据处理: cs/Missing Semester/lec4.md
+        - 第 5 讲 · 命令行环境: cs/Missing Semester/lec5.md
+        - 第 6 讲 · Git: cs/Missing Semester/lec6.md
+        - 第 7 讲 · 调试与性能分析: cs/Missing Semester/lec7.md
   - ZJU:
+    - 数据结构基础（FDS）:
+      - 第 2 章 · 算法分析: school/fds/chap2.md
+      - 第 3 章 · 表、栈与队列: school/fds/chap3.md
+      - 第 4 章 · 树: school/fds/chap4.md
+      - 第 5 章 · 堆: school/fds/chap5.md
+      - 第 8 章 · 并查集: school/fds/chap8.md
+      - 第 9 章 · 图论: school/fds/chap9.md
+    - 高级数据结构（ADS）: school/ads.md
+    - Verilog: school/verilog.md
+    - 数据可视化: school/visual.md
     - 哲学问题:
       - 知识论: school/question/knowledge.md
       - 心灵与自我: school/question/mind.md
       - 自由意志与道德责任: school/question/freewill.md
-    - 数据结构基础 | fds: 
-      - chapter 2 Algorithm analysis: school/fds/chap2.md
-      - chapter 3 List,Stacks,Queues: school/fds/chap3.md
-      - chapter 4 Trees: school/fds/chap4.md
-      - chapter 5 Heaps: school/fds/chap5.md
-      - chapter 8: school/fds/chap8.md
-      - chapter 9: school/fds/chap9.md
-    - 高级数据结构(ads): school/ads.md
-    - verilog笔记: school/verilog.md
-  - project:
+  - 项目:
     - Simple Tasker: project/simpletasker.md
-    - dreamland(blog):
-      - 逆向学习手册: project/dreamland/study.md
+    - Dreamland 博客逆向学习手册: project/dreamland/study.md
   - 方法论:
-    - 用anki记忆:
-      - anki基本概念: methodology/anki_idea.md
-      - anki特殊语法: methodology/anki_gram.md
     - 阅读工作流: life/note/read_flow.md
+    - Anki 记忆:
+      - 基本概念: methodology/anki_idea.md
+      - 卡片语法: methodology/anki_gram.md
+    - 理财与投资: methodology/money.md
   - 文艺向:
-    - Reading: 
-      - 一次讲座: life/reading/好趣味与坏艺术讲座.md
-      - 当尼采哭泣: life/reading/nicai.md
-      - 堕落 流放与王国: life/reading/camus1.md
-      - 在绝望之巅: life/reading/despair.md
-      - 我不在意人类的失败: life/reading/failure.md
-      - 将熟悉变为陌生: life/reading/strange.md
-      - 罪与罚: life/reading/crime.md
-      - 福格行为模型: life/reading/action.md
-      - 花束般的恋爱: life/reading/flower_love.md
-      - 绝叫: life/reading/shoutout.md
-      - 冯友兰哲学: life/reading/life_philo.md
-      - 汪曾祺写作: life/reading/writing.md
-      - 地粮·天粮: life/reading/food.md
-      - 哲学家的最后一课: life/reading/last_lesson.md
-      - 错位的复仇: life/reading/revenge.md
-      - 海边的卡夫卡: life/reading/karfka.md
-      - 德米安: life/reading/dma.md
+    - 阅读:
+      - 小说与散文:
+        - 当尼采哭泣: life/reading/nicai.md
+        - 堕落·流放与王国: life/reading/camus1.md
+        - 加缪手记: life/reading/camus_note.md
+        - 罪与罚: life/reading/crime.md
+        - 花束般的恋爱: life/reading/flower_love.md
+        - 绝叫: life/reading/shoutout.md
+        - 地粮·天粮: life/reading/food.md
+        - 海边的卡夫卡: life/reading/karfka.md
+        - 德米安: life/reading/dma.md
+        - 焦虑的人: life/reading/nervous.md
+      - 哲学与社会:
+        - 在绝望之巅: life/reading/despair.md
+        - 我不在意人类的失败: life/reading/failure.md
+        - 将熟悉变为陌生: life/reading/strange.md
+        - 冯友兰谈哲学: life/reading/life_philo.md
+        - 哲学家的最后一课: life/reading/last_lesson.md
+        - 错位的复仇: life/reading/revenge.md
+      - 写作与艺术:
+        - 汪曾祺谈写作: life/reading/writing.md
+        - 好趣味与坏艺术（讲座）: life/reading/好趣味与坏艺术讲座.md
+      - 行为与选择:
+        - 福格行为模型: life/reading/action.md
+        - Hell Yeah or No: life/reading/hyon.md
       - 福柯系列:
         - 前言: life/reading/foucault/index.md
         - 如何阅读福柯: life/reading/foucault/how_to_read.md
     - 思想主题档案:
       - 绵延: life/thoughts/flow.md
       - 命运: life/thoughts/fate.md
-    - Music:
+    - 音乐:
       - 乐理笔记: life/music/theory.md
       - 创作笔记: life/music/rhyme.md
-      - 26年: life/music/26_1.md
+      - 2026 年听歌记录: life/music/26_1.md
     - 无用之用:
-      - 自律: life/note/focus.md
+      - 自律与专注: life/note/focus.md
       - 花: life/note/flower.md
   - 朋友们: friends.md
