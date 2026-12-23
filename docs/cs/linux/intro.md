@@ -114,7 +114,7 @@ Linux里目录分割符`/` 和 win里 `\`;Linux的根节点即为`/`,用`~`可�
 
 - 以`apt`为例,[软件包仓库和配置镜像](https://www.zouht.com/4399.html#:~:text=1.9.1-,%E8%BD%AF%E4%BB%B6%E5%8C%85%E4%BB%93%E5%BA%93%E5%92%8C%E9%85%8D%E7%BD%AE%E9%95%9C%E5%83%8F,-Ubuntu%20%E7%9A%84%E8%BD%AF%E4%BB%B6)
 
-- `sudo apt upgrade`: 更新仓库索引
+- `sudo apt update`: 更新仓库索引；`sudo apt upgrade`: 升级已安装的软件包
 - `sudo apt install`
 - `apt list --installed`
 - `sudo apt remove xx`: 移除
@@ -160,7 +160,7 @@ Linux里目录分割符`/` 和 win里 `\`;Linux的根节点即为`/`,用`~`可�
 - `Ctrl + Z`: 把任务挂到后台，一开始会自动暂停，如果需要继续运行要用`bg`
 - `xx &`: 如果在运行前就决定挂到后台直接加`&`
 - `fg`: 把后台任务取回前台，有多个后台任务时默认取回最近一个，也可以用序号指定 `fg %序号`,序号查询可以用`jobs`
-- 想在ssh/shell关闭情况下继续任务，在命令前加`nohup`即可
+- 想让非交互任务在 SSH 断开后继续运行，可以用 `nohup 命令 > run.log 2>&1 &`。`nohup` 让命令忽略挂断信号，末尾的 `&` 让它在后台运行
 
 ### 维新派——终端复用器`tmux`
 
@@ -168,14 +168,14 @@ Linux里目录分割符`/` 和 win里 `\`;Linux的根节点即为`/`,用`~`可�
 - 每个Session 创建后，环境变量、当前目录等状态是独立的
     - 一个 Session 是一个浏览器窗口，而一个 Window 是当前浏览器窗口的一个标签页。一旦关闭session，session下的window也就关闭了，而所有window操作都必须在某个具体session内执行
     - Pane是在window中启动的，所有pane操作都必须在某个window中执行
-- `tmux` 创建默认名称session，通过`-s name`传入自定义名字参数
+- `tmux` 创建默认名称的 session，用 `tmux new -s name` 创建指定名称的 session
 - `tmux ls` 列出已启动的session
 - `tmux attach` 连接一个已创建的session,默认最近使用的，加入`-t`参数符可连接指定名称的session
-- 在一个已连接的session中可以`exit`直接关闭这个session，注意不是detach，删除后就没了。如果要指定关闭某个session: `tmux kill-session -t [名称]`
+- `exit` 退出当前 shell。默认情况下，pane 里最外层的 shell 退出后，当前 pane 会关闭。最后一个 pane 关闭时，所在的 window 也会关闭；最后一个 window 关闭时，session 才会结束。如果要指定关闭某个session: `tmux kill-session -t [名称]`
 - `Ctrl + B` 作为prefix表明该命令是输给tmux的，所有tmux快捷键都会以该prefix开头，按完后松手再按具体指令
     - `D`: 脱离(*Detach*)一个启动的session
     - `C`: 新建window
-    - `Ctrl+&`: 关闭当前window
+    - `&`: 关闭当前window
     - `P/N/[数字]/w`: 切换到前一个/下一个/对应序号的window，以及最后一个用**列表切换**，可以上下键选择,其中可以直接跨session切换
     - `%/"`: 竖直/水平切分当前pane
     - `X`: 关闭Pane
